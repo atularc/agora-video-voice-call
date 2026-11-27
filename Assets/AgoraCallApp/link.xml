@@ -1,0 +1,8 @@
+<!--
+  Keeps the Agora SDK code whole in Android/iOS builds.
+  VideoTile reads the rotation of each video frame from Agora's TextureManager,
+  so that code must not be stripped away.
+-->
+<linker>
+  <assembly fullname="AgoraRtcSDK" preserve="all" />
+</linker>

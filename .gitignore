@@ -136,3 +136,18 @@ crashlytics-build.properties
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# ---------------- Agora call app ----------------
+
+# The Agora SDK is about 1 GB, too big for GitHub, and it is Agora's own download.
+# Everyone imports it themselves (see README, step 2).
+/[Aa]ssets/[Aa]gora-RTC-Plugin/
+/[Aa]ssets/[Aa]gora-RTC-Plugin.meta
+
+# Android signing keys must never be uploaded.
+*.keystore
+*.jks
+
+# Local secret files, in case you add any.
+*.env
+*.secret
